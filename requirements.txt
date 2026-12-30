@@ -1,0 +1,8 @@
+numpy
+scipy
+rasterio
+matplotlib
+scikit-image
+pillow
+pyproj
+shapely

@@ -1,0 +1,4 @@
+cikti/
+veri/ham/*.tif
+__pycache__/
+*.pyc
