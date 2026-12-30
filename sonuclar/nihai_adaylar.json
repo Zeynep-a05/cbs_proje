@@ -1,0 +1,72 @@
+{
+ "B1": {
+  "analiz": "1",
+  "bolge_id": 28,
+  "ha": 54.4,
+  "puan": 0.701,
+  "egim": 17.4,
+  "kampus_km": 0.27,
+  "tgb_km": 1.76,
+  "kardemir_km": 1.59,
+  "osb_km": 6.15,
+  "faya_en_yakin_km": 4.28,
+  "lat": 41.19793,
+  "lon": 32.65265
+ },
+ "B2": {
+  "analiz": "1",
+  "bolge_id": 25,
+  "ha": 4.6,
+  "puan": 0.814,
+  "egim": 16.7,
+  "kampus_km": 0.07,
+  "tgb_km": 0.7,
+  "kardemir_km": 2.89,
+  "osb_km": 7.41,
+  "faya_en_yakin_km": 4.7,
+  "lat": 41.20795,
+  "lon": 32.66236
+ },
+ "T1": {
+  "analiz": "2",
+  "bolge_id": 104,
+  "ha": 29.4,
+  "puan": 0.859,
+  "egim": 9.5,
+  "kampus_km": 1.2,
+  "tgb_km": 2.85,
+  "kardemir_km": 1.44,
+  "osb_km": 5.08,
+  "faya_en_yakin_km": 5.35,
+  "lat": 41.18757,
+  "lon": 32.65553
+ },
+ "T4": {
+  "analiz": "2",
+  "bolge_id": 155,
+  "ha": 19.9,
+  "puan": 0.861,
+  "egim": 5.9,
+  "kampus_km": 3.4,
+  "tgb_km": 5.13,
+  "kardemir_km": 0.89,
+  "osb_km": 2.75,
+  "faya_en_yakin_km": 5.75,
+  "lat": 41.16783,
+  "lon": 32.64593
+ },
+ "T3": {
+  "analiz": "2",
+  "bolge_id": 189,
+  "ha": 78.0,
+  "puan": 0.822,
+  "egim": 7.0,
+  "kampus_km": 5.88,
+  "tgb_km": 7.63,
+  "kardemir_km": 2.46,
+  "osb_km": 0.89,
+  "faya_en_yakin_km": 4.97,
+  "lat": 41.14786,
+  "lon": 32.6295
+ }
+}

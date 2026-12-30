@@ -1,0 +1,100 @@
+{
+ "B1": {
+  "sorgu": 19,
+  "bulunan": 19,
+  "tekil_parsel": 19,
+  "nitelik_sayilari": {
+   "Tarla": 17,
+   "Orman": 1,
+   "Mera": 1
+  },
+  "mahalleler": [
+   "Aşağı Kızılcaören",
+   "Kılavuzlar",
+   "Öğlebeli"
+  ],
+  "aday_ha": 53.2,
+  "kesisim_payi_yuzde": {
+   "Tarla": 26,
+   "Orman": 5,
+   "Mera": 2
+  },
+  "tarim_parseli_medyan_ha": 1.27
+ },
+ "B2": {
+  "sorgu": 16,
+  "bulunan": 16,
+  "tekil_parsel": 12,
+  "nitelik_sayilari": {
+   "Tarla": 16
+  },
+  "mahalleler": [
+   "Kılavuzlar"
+  ],
+  "aday_ha": 4.3,
+  "kesisim_payi_yuzde": {
+   "Tarla": 66
+  },
+  "tarim_parseli_medyan_ha": 0.49
+ },
+ "T1": {
+  "sorgu": 25,
+  "bulunan": 24,
+  "tekil_parsel": 17,
+  "nitelik_sayilari": {
+   "Tarla": 16,
+   "Orman": 6,
+   "Arsa": 2
+  },
+  "mahalleler": [
+   "Aşağı Kızılcaören"
+  ],
+  "aday_ha": 28.8,
+  "kesisim_payi_yuzde": {
+   "Tarla": 41,
+   "Orman": 24,
+   "Arsa": 4
+  },
+  "tarim_parseli_medyan_ha": 1.08
+ },
+ "T4": {
+  "sorgu": 18,
+  "bulunan": 15,
+  "tekil_parsel": 15,
+  "nitelik_sayilari": {
+   "Bahçe": 8,
+   "Tarla": 5,
+   "Ham Toprak": 1,
+   "Demir Yolu": 1
+  },
+  "mahalleler": [
+   "Aşağı Kızılcaören"
+  ],
+  "aday_ha": 19.0,
+  "kesisim_payi_yuzde": {
+   "Diğer": 10,
+   "Bahçe": 8,
+   "Tarla": 5
+  },
+  "tarim_parseli_medyan_ha": 0.21
+ },
+ "T3": {
+  "sorgu": 17,
+  "bulunan": 14,
+  "tekil_parsel": 14,
+  "nitelik_sayilari": {
+   "Tarla": 10,
+   "Bağ": 4
+  },
+  "mahalleler": [
+   "Kale",
+   "Çerçiler"
+  ],
+  "aday_ha": 76.8,
+  "kesisim_payi_yuzde": {
+   "Tarla": 8,
+   "Bağ": 1
+  },
+  "tarim_parseli_medyan_ha": 0.44
+ }
+}

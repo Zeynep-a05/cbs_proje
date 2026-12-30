@@ -1,0 +1,42 @@
+{
+ "B1": {
+  "yola_mesafe_m": 46,
+  "Müh. Fak.": 0.5,
+  "Mevcut teknokent": 1.2,
+  "Kardemir": 1.3,
+  "OSB": 8.8,
+  "Kent merkezi": 2.6
+ },
+ "B2": {
+  "yola_mesafe_m": 46,
+  "Müh. Fak.": 0.2,
+  "Mevcut teknokent": 0.5,
+  "Kardemir": 5.1,
+  "OSB": 12.7,
+  "Kent merkezi": 5.0
+ },
+ "T1": {
+  "yola_mesafe_m": 0,
+  "Müh. Fak.": 7.4,
+  "Mevcut teknokent": 6.1,
+  "Kardemir": 2.0,
+  "OSB": 7.4,
+  "Kent merkezi": 4.1
+ },
+ "T4": {
+  "yola_mesafe_m": 0,
+  "Müh. Fak.": 9.1,
+  "Mevcut teknokent": 7.8,
+  "Kardemir": 0.6,
+  "OSB": 2.9,
+  "Kent merkezi": 4.1
+ },
+ "T3": {
+  "yola_mesafe_m": 0,
+  "Müh. Fak.": 10.9,
+  "Mevcut teknokent": 9.7,
+  "Kardemir": 4.0,
+  "OSB": 0.2,
+  "Kent merkezi": 5.5
+ }
+}
